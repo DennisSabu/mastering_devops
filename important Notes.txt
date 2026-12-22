@@ -1,0 +1,21 @@
+After Install Git::
+1. '-git version' in termial
+1.1. Create Account in Local Repository::
+//create account name::  git config --global user.name 'DENNIS'
+//create email :: git config --global user.email 'dennissabu@gmail.com' 
+1.1.1. Start Git command:: git init
+1.1.2. Check Status command:: git status
+1.1.3.Add file in Git command:: git add <filename with extensions>
+1.1.3.1 Add Multiple files in Git command:: git add ./
+1.1.4. Then commit the files in Git command:: git commit -m 'Add <filename with extensions> file'
+1.1.4.1 Then commit the files in Git command:: git commit -m 'Add <filename with extensions> files'
+1.1.5. Then check logs with commit as git command:: git log
+1.1.6.Restore Older commit:: git checkout <commit id in git log>
+1.1.7. To go back Current State Git command:: git checkout main
+1.1.8. to forcefully to return main:: git checkout -f 
+
+
+1.2. Create Account in Remote Repository::
+1.2.1. Create Repository in GitHub/AWS/Azure/GCP
+1.2.2. Git command to Start Remote:: git remote add origin https://github.com/DennisSabu/mastering_devops.git
+1.2.3. Push Git command:: git push -u origin main

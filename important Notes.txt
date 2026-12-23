@@ -19,3 +19,12 @@ After Install Git::
 1.2.1. Create Repository in GitHub/AWS/Azure/GCP
 1.2.2. Git command to Start Remote:: git remote add origin https://github.com/DennisSabu/mastering_devops.git
 1.2.3. Push Git command:: git push -u origin main
+1.2.4. Create Branch name git command:: git branch Aegon1 then Start that Branch git command:: git checkout Aegon1
+1.2.5. Return to Main Branch git command:: git checkout main
+<Shortcut method for Create Branch name and Start Branch Git Command:: git checkout -b Ezio>
+1.2.6. Create new branch inside Branch:: git branch Aegon2 Aegon1
+1.2.7. Remove Origin git command:: git remote remove origin
+1.2.8. Delete Branch git command:: git branch -d Aegon1
+1.2.9. Add files as Git Command:: git add ./
+1.2.10. Commit command After Modifying Files:: git commit -m ‘Modify <Filename>’
+1.2.11. Upload the Git Repository Online Command :: git push –set-upstream Origin AegonEzio

@@ -28,3 +28,5 @@ After Install Git::
 1.2.9. Add files as Git Command:: git add ./
 1.2.10. Commit command After Modifying Files:: git commit -m ‘Modify <Filename>’
 1.2.11. Upload the Git Repository Online Command :: git push –set-upstream Origin AegonEzio
+<Shortcut method for upstream:: git push -u Origin AegonEzio>
+1.2.12. Update Remote Repository to Local Repository git Command:: git pull

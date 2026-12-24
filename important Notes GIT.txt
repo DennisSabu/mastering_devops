@@ -30,3 +30,8 @@ After Install Git::
 1.2.11. Upload the Git Repository Online Command :: git push –set-upstream Origin AegonEzio
 <Shortcut method for upstream:: git push -u Origin AegonEzio>
 1.2.12. Update Remote Repository to Local Repository git Command:: git pull
+1.2.13. To Merge Sub-Branch to Main Branch git command:: git merge AegonEzio
+1.2.14. Update Main Branch git command:: git push Origin main
+
+
+These are the steps need to Follow

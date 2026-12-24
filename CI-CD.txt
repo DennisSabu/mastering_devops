@@ -6,3 +6,30 @@ To Start CI/CD Pipelines
     "run" : "node index.js",
     "test": "node test.js"
   },
+4. Create new folder:: .github then create new sub-folder workflows
+5. Create new file:: Pipelines.yaml inside workflows folder
+5. Type scripts for Pipelines files
+name:: CI Pipelines
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      - name: Install dependencies
+        run: npm install
+      - name: Run tests
+        run: npm test
+6. In Terminal, type command:: git add .
+7. type this command : git commit -m " Add CI Pipelines"
+8. type this command:: git push
+9.Type the command:: git checkout main then then type:: git merge AegonOne after that type:: git push DennisMain

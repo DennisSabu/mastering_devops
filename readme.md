@@ -1,3 +1,4 @@
 ## Hello, World!
 
-##Thid is Devops Tutorials
+##This is Devops Tutorials
+##You have completed the GIT Tutorials.

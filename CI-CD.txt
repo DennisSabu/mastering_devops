@@ -1,0 +1,8 @@
+To Start CI/CD Pipelines
+1. In Terminal, Type command:: git clone https://github.com/DennisSabu/mastering_devops.git
+2. Create File, like :: index.js test file:: test.js
+3. Open package.json file:: write the scripts in Scripts Section
+"scripts": {
+    "run" : "node index.js",
+    "test": "node test.js"
+  },
